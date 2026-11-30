@@ -1,0 +1,46 @@
+# 构建产物 / 备份 / 临时文件
+dist/
+_backup/
+qa/
+work/
+source/
+source_2026/
+_ref/
+web/_qa/
+
+# 开发与 QA 脚本（不发布）
+tools/qa_*.py
+tools/debug_*.py
+tools/probe_*.py
+tools/inspect_*.py
+tools/patch_*.py
+tools/qa_sync_two_devices.py
+tools/taste_fetch.py
+tools/__pycache__/
+
+# 题库中间产物与备份
+data/merged/*.bak*
+data/merged/*_backup.json
+data/merged/review_*.txt
+data/merged/review_detail_out.txt
+data/merged/duplicate_candidates.tsv
+data/merged/priority_report.tsv
+data/merged/number_scan.txt
+
+# 服务器部署原始文档（含 IP，不发布）
+deploy/阿里云部署说明.md
+deploy/卡片入口QR.png
+
+# 单文件构建副本（仓库根目录的 index.html 为发布版）
+基金从业三色卡片.html
+
+# Python / 系统
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 个人数据
+*.op
+progress.json
+progress_backup_*.json
