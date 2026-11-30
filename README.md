@@ -4,6 +4,11 @@
 >
 > 它不是一个"刷题 App"的复刻，而是围绕**人类记忆机制**设计的一套 30 天学习流程。
 
+🔗 **在线演示**：<https://simonzhong61776.github.io/fundcards/>
+📦 **仓库地址**：<https://github.com/SimonZhong61776/fundcards>
+
+> 演示版数据保存在浏览器本地；跨设备同步需按 `deploy/部署说明.md` 部署同步服务。
+
 ---
 
 ## 这个项目是怎么来的
